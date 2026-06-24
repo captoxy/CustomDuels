@@ -1,0 +1,28 @@
+name: Compila CustomDuels
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Scarica il codice
+        uses: actions/checkout@v4
+
+      - name: Installa Java 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - name: Compila con Maven
+        run: mvn clean package -B
+
+      - name: Carica il JAR compilato
+        uses: actions/upload-artifact@v4
+        with:
+          name: CustomDuels
+          path: target/CustomDuels-1.0-SNAPSHOT.jar
