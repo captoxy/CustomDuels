@@ -1,0 +1,7 @@
+# Configurazione Principale di CustomDuels
+spawn-world: "SpawnSMP"
+
+# Le arene e i kit verranno salvati qui sotto automaticamente quando usi i comandi in-game
+arenas: {}
+kits: {}
+
