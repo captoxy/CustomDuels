@@ -1,0 +1,37 @@
+name: CustomDuels
+version: 1.0
+main: it.tuonome.duels.CustomDuels
+api-version: 1.21
+description: Plugin avanzato di Duels con supporto Crystal PvP, GUI e rigenerazione arene a lag-zero.
+author: TuoNome
+
+commands:
+  duels1v1:
+    description: Sfidati in un duello 1v1 diretto contro un giocatore.
+    usage: /duels1v1 <giocatore>
+    permission: duels.user
+  duels2v2:
+    description: Sfidati in un duello 2v2 diretto inserendo il tuo alleato e i due avversari.
+    usage: /duels2v2 <alleato> <nemico1> <nemico2>
+    permission: duels.user
+  rtpqueue1v1:
+    description: Entra nella coda casuale automatica per i duelli 1v1.
+    usage: /rtpqueue1v1
+    permission: duels.user
+  rtpqueue2v2:
+    description: Entra nella coda casuale automatica per i duelli 2v2.
+    usage: /rtpqueue2v2
+    permission: duels.user
+  da:
+    description: Comando amministrativo per la gestione di arene e kit di CustomDuels.
+    usage: /da [create/setspawn1/setspawn2/createkit]
+    permission: duels.admin
+    aliases: [duelsadmin]
+
+permissions:
+  duels.user:
+    description: Permette ai giocatori di fare duelli ed entrare in coda.
+    default: true
+  duels.admin:
+    description:
+
